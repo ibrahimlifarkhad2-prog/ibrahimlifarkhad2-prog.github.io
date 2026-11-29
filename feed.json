@@ -9,5 +9,17 @@
         "name": "Farxad"
     },
     "items": [
+        {
+            "id": "https://ibrahimfarkhad2-prog.github.io/zoonookly/",
+            "url": "https://ibrahimfarkhad2-prog.github.io/zoonookly/",
+            "title": "ZooNookly",
+            "author": {
+                "name": "Farxad"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-11-29T15:21:31+04:00",
+            "date_modified": "2026-11-29T15:21:31+04:00"
+        }
     ]
 }
