@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
     <title>ZooNookly</title>
-    <link href="https://ibrahimfarkhad2-prog.github.io/feed.xml" rel="self" />
-    <link href="https://ibrahimfarkhad2-prog.github.io" />
+    <link href="https://ibrahimlifarkhad2-prog.github.io/feed.xml" rel="self" />
+    <link href="https://ibrahimlifarkhad2-prog.github.io" />
     <updated>2026-11-29T15:21:31+04:00</updated>
     <author>
         <name>Farxad</name>
     </author>
-    <id>https://ibrahimfarkhad2-prog.github.io</id>
+    <id>https://ibrahimlifarkhad2-prog.github.io</id>
 
     <entry>
         <title>ZooNookly</title>
         <author>
             <name>Farxad</name>
         </author>
-        <link href="https://ibrahimfarkhad2-prog.github.io/zoonookly/"/>
-        <id>https://ibrahimfarkhad2-prog.github.io/zoonookly/</id>
+        <link href="https://ibrahimlifarkhad2-prog.github.io/zoonookly/"/>
+        <id>https://ibrahimlifarkhad2-prog.github.io/zoonookly/</id>
 
         <updated>2026-11-29T15:21:31+04:00</updated>
             <summary></summary>
