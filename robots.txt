@@ -1,3 +1,3 @@
 User-agent: *
 Disallow:
-Sitemap: http://ZooNookly.com/sitemap.xml
+Sitemap: https://ibrahimlifarkhad2-prog.github.io/sitemap.xml
